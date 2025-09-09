@@ -1,0 +1,18 @@
+# ✅ Lista de Tareas Dinámica
+
+Aplicación web para gestionar una lista de tareas en tiempo real.
+
+## 🚀 Tecnologías utilizadas
+- HTML5
+- CSS3 (Bootstrap 5)
+- JavaScript (DOM)
+
+## 📌 Funcionalidades
+- Agregar tareas mediante un input.
+- Mostrar la lista en pantalla.
+- Eliminar tareas individualmente.
+
+## 🛠️ Cómo usarlo
+1. Ingresa una tarea en el campo de texto.
+2. Haz clic en **"Agregar"**.
+3. Elimina tareas usando el botón correspondiente.
